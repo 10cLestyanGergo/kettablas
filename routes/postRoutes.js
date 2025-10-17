@@ -43,4 +43,5 @@ router.delete("/:id",(req,res)=>{
       Post.deletePost(id);
       res.status(200).json({message: "Delete successful"})
 })
+
 export default router;
